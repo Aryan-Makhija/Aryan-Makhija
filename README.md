@@ -60,70 +60,39 @@
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="170"><b>💻 Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,html,css,sass&theme=dark" alt="Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🎨 Frontend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,figma&theme=dark" alt="Frontend" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>⚙️ Backend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,&theme=dark" alt="Backend" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🗄️ Databases</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,pinecone&theme=dark" alt="Databases" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🔧 DevOps & Cloud</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,nginx,vercel&theme=dark" alt="DevOps and Cloud" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧰 Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,bash&theme=dark" alt="Tools" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🤖 AI & Data</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-      <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,html,css,sass,react,nextjs&theme=dark" alt="Row 1" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=vite,tailwind,figma,nodejs,express,mongodb,postgres&theme=dark" alt="Row 2" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=redis,docker,nginx,vercel,git&theme=dark" alt="Row 3" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=github,vscode,postman&theme=dark" alt="Row 4" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=npm,bash&theme=dark" alt="Row 5" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+</p>
 
 </div>
 
 ---
-
 ## 📊 GitHub Analytics
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Aryan-Makhija&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan-Makhija&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/><br/>
 
 <img width="80%" src="https://streak-stats.demolab.com?user=Aryan-Makhija&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aryan-Makhija&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 
 </div>
 
